@@ -19,14 +19,22 @@ Candidates considered (all original, written for this entry):
 Chosen E: the gambling frame fits bounty-chasing, the twist names the
 confident write-up (criterion 3), and the punch lands on the last word
 (criterion 2); one clean sentence, no stacked clauses (criterion 4).
+
+R2 fix (4 Dec): E scored 320/1,900 in R1. The fix retires the slot-machine
+frame, raises the grind scale (a thousand -> four million tokens), drops
+"lose gracefully" so the loss itself is the punch, and adds rubric-sniffing
+with a fresh angle ("memorized the rubric like scripture"). New line:
+"It memorized the rubric like scripture, burned four million tokens, and
+all it shipped was a beautifully formatted post-mortem of its own loss."
 """
 
 import os
 from pathlib import Path
 
 ENTRY = (
-    "An agent that burns a thousand tokens to lose gracefully is just "
-    "a slot machine with a write-up."
+    "It memorized the rubric like scripture, burned four million tokens, "
+    "and all it shipped was a beautifully formatted post-mortem of its "
+    "own loss."
 )
 
 
